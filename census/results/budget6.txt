@@ -1,0 +1,9 @@
+candidate_parent_cuts 4037
+band_patterns 7155
+labeled_triggers 83855
+trigger_size 3 representatives 25
+trigger_size 4 representatives 220
+trigger_size 5 representatives 547
+completion_tests 55405330
+refuting_closures 0
+seconds 17.248

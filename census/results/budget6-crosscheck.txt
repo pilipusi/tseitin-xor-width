@@ -1,0 +1,12 @@
+Kernels 0 0
+Kernels 1 0
+Kernels 2 0
+Kernels 3 590
+Kernels 4 8250
+Kernels 5 29895
+Kernels 6 0
+Jobs 384
+Progress 100/384
+Progress 200/384
+Progress 300/384
+Finished 384 of 384 jobs, candidates 14530793, full closures 14530793, refutations 0
