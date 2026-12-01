@@ -1,0 +1,2 @@
+Lean 4.19.0 verified the 235-line refutation for full census ID 4650 with edge indices 9 and 13.
+'Battle006.heldOutWidthFour' depends on axioms: [propext]

@@ -1,0 +1,328 @@
+{
+  "groups": [
+    {
+      "order": 6,
+      "graph_type": "triangle_free",
+      "graph_count": 1,
+      "graphs_with_wins": 1,
+      "trials_by_cross_edge_count": {
+        "2": 18,
+        "incident": 18
+      },
+      "wins_by_cross_edge_count": {
+        "2": 18,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          1,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "order": 8,
+      "graph_type": "has_triangle",
+      "graph_count": 1,
+      "graphs_with_wins": 1,
+      "trials_by_cross_edge_count": {
+        "0": 6,
+        "1": 27,
+        "2": 9,
+        "incident": 24
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 12,
+        "2": 6,
+        "incident": 0
+      },
+      "first_wins": {
+        "1": [
+          6,
+          2,
+          3
+        ],
+        "2": [
+          6,
+          3,
+          8
+        ]
+      }
+    },
+    {
+      "order": 8,
+      "graph_type": "triangle_free",
+      "graph_count": 2,
+      "graphs_with_wins": 2,
+      "trials_by_cross_edge_count": {
+        "0": 8,
+        "1": 56,
+        "2": 20,
+        "incident": 48
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 0,
+        "2": 16,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          4,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "order": 10,
+      "graph_type": "has_triangle",
+      "graph_count": 6,
+      "graphs_with_wins": 6,
+      "trials_by_cross_edge_count": {
+        "0": 174,
+        "1": 221,
+        "2": 53,
+        "3": 2,
+        "incident": 180
+      },
+      "wins_by_cross_edge_count": {
+        "0": 10,
+        "1": 56,
+        "2": 26,
+        "3": 0,
+        "incident": 0
+      },
+      "first_wins": {
+        "0": [
+          18,
+          0,
+          5
+        ],
+        "1": [
+          11,
+          1,
+          10
+        ],
+        "2": [
+          11,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "order": 10,
+      "graph_type": "triangle_free",
+      "graph_count": 5,
+      "graphs_with_wins": 2,
+      "trials_by_cross_edge_count": {
+        "0": 117,
+        "1": 216,
+        "2": 42,
+        "incident": 150
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 0,
+        "2": 10,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          20,
+          0,
+          11
+        ]
+      }
+    },
+    {
+      "order": 12,
+      "graph_type": "has_triangle",
+      "graph_count": 38,
+      "graphs_with_wins": 30,
+      "trials_by_cross_edge_count": {
+        "0": 2288,
+        "1": 1788,
+        "2": 354,
+        "3": 16,
+        "incident": 1368
+      },
+      "wins_by_cross_edge_count": {
+        "0": 56,
+        "1": 228,
+        "2": 115,
+        "3": 0,
+        "incident": 0
+      },
+      "first_wins": {
+        "0": [
+          46,
+          1,
+          5
+        ],
+        "1": [
+          29,
+          7,
+          15
+        ],
+        "2": [
+          29,
+          7,
+          11
+        ]
+      }
+    },
+    {
+      "order": 12,
+      "graph_type": "triangle_free",
+      "graph_count": 16,
+      "graphs_with_wins": 2,
+      "trials_by_cross_edge_count": {
+        "0": 862,
+        "1": 868,
+        "2": 142,
+        "incident": 576
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 0,
+        "2": 12,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          50,
+          0,
+          7
+        ]
+      }
+    },
+    {
+      "order": 14,
+      "graph_type": "has_triangle",
+      "graph_count": 274,
+      "graphs_with_wins": 157,
+      "trials_by_cross_edge_count": {
+        "0": 27532,
+        "1": 15668,
+        "2": 2696,
+        "3": 136,
+        "incident": 11508
+      },
+      "wins_by_cross_edge_count": {
+        "0": 329,
+        "1": 1196,
+        "2": 542,
+        "3": 0,
+        "incident": 0
+      },
+      "first_wins": {
+        "0": [
+          122,
+          0,
+          15
+        ],
+        "1": [
+          114,
+          0,
+          5
+        ],
+        "2": [
+          114,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "order": 14,
+      "graph_type": "triangle_free",
+      "graph_count": 60,
+      "graphs_with_wins": 2,
+      "trials_by_cross_edge_count": {
+        "0": 5606,
+        "1": 3908,
+        "2": 566,
+        "incident": 2520
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 0,
+        "2": 14,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          396,
+          0,
+          19
+        ]
+      }
+    },
+    {
+      "order": 16,
+      "graph_type": "has_triangle",
+      "graph_count": 2233,
+      "graphs_with_wins": 937,
+      "trials_by_cross_edge_count": {
+        "0": 334458,
+        "1": 150050,
+        "2": 23420,
+        "3": 1196,
+        "incident": 107184
+      },
+      "wins_by_cross_edge_count": {
+        "0": 2178,
+        "1": 6848,
+        "2": 2818,
+        "3": 0,
+        "incident": 0
+      },
+      "first_wins": {
+        "0": [
+          627,
+          0,
+          21
+        ],
+        "1": [
+          623,
+          13,
+          16
+        ],
+        "2": [
+          623,
+          13,
+          20
+        ]
+      }
+    },
+    {
+      "order": 16,
+      "graph_type": "triangle_free",
+      "graph_count": 301,
+      "graphs_with_wins": 2,
+      "trials_by_cross_edge_count": {
+        "0": 42650,
+        "1": 23060,
+        "2": 2918,
+        "incident": 14448
+      },
+      "wins_by_cross_edge_count": {
+        "0": 0,
+        "1": 0,
+        "2": 16,
+        "incident": 0
+      },
+      "first_wins": {
+        "2": [
+          3920,
+          0,
+          19
+        ]
+      }
+    }
+  ]
+}

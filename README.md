@@ -14,6 +14,10 @@ For the dodecahedral graph, the minimum refutation width over all matchings of e
 
 **Computational census.** The exhaustive matching checks establish that seven pairs are necessary for width 4 on the dodecahedron. The same method rules out halving the width from 8 to 4 on Desargues and Pappus with at most eight pairs. [Census method, certificates, and replay instructions](census/README.md)
 
+## Experiments
+
+Battle 006 evaluates static and adaptive one-pair selection on held-out cubic graphs. It includes 779,175 exact trial labels, a direct resolution audit, Lean-checked witnesses, and proofs of structural rules for selecting XOR pairs. [Battle 006 results and replay](experiments/battle-006/README.md)
+
 ## Reproduce
 
 Check the Lean proof using Lean 4.19.0 and Python 3.9 or newer.
