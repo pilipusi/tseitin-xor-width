@@ -1,0 +1,47 @@
+{
+  "graphs": 7805,
+  "paths": 375964,
+  "exceptional_paths": 9212,
+  "path_categories": {
+    "disjoint": 366752,
+    "one repeated endpoint": 7694,
+    "shared rail": 996,
+    "two repeated endpoints": 522
+  },
+  "initial_markers": {
+    "one repeated endpoint, arity 3": 7694,
+    "shared rail, arity 2": 996,
+    "two repeated endpoints, arity 2": 522
+  },
+  "terminal_types_by_path_category": {
+    "one repeated endpoint → binary smoothing": 280,
+    "one repeated endpoint → ternary proxy": 7414,
+    "shared rail → binary smoothing": 789,
+    "shared rail → ternary proxy": 207,
+    "two repeated endpoints → binary smoothing": 414,
+    "two repeated endpoints → ternary proxy": 108
+  },
+  "terminal_orders": {
+    "6": 481,
+    "8": 472,
+    "10": 1036,
+    "12": 2375,
+    "14": 4848
+  },
+  "reduction_depths": {
+    "0": 6192,
+    "1": 1750,
+    "2": 769,
+    "3": 345,
+    "4": 156
+  },
+  "steps_across_all_branches": {
+    "binary adjacent": 332,
+    "binary common and distinct": 416,
+    "binary common and repeated": 118,
+    "binary repeated": 226,
+    "ternary one edge": 3337,
+    "ternary two edges": 375,
+    "unary": 226
+  }
+}

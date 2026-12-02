@@ -1,0 +1,51 @@
+{
+  "graphs": 7805,
+  "path_components": 375964,
+  "disjoint_strip_paths": 366752,
+  "exceptional_paths": 9212,
+  "exception_margins": {
+    "repeated_outside_endpoint": 8325,
+    "terminal_endpoint_in_strip": 996
+  },
+  "disjoint_categories": {
+    "disjoint_strip_and_endpoints": 366752,
+    "repeated_outside_endpoint": 8216,
+    "terminal_endpoint_in_strip": 887,
+    "terminal_endpoint_in_strip+repeated_outside_endpoint": 109
+  },
+  "categories_by_column_count": {
+    "1": {
+      "disjoint_strip_and_endpoints": 335396
+    },
+    "2": {
+      "disjoint_strip_and_endpoints": 28848,
+      "repeated_outside_endpoint": 7358
+    },
+    "3": {
+      "disjoint_strip_and_endpoints": 2245,
+      "repeated_outside_endpoint": 756,
+      "terminal_endpoint_in_strip": 788,
+      "terminal_endpoint_in_strip+repeated_outside_endpoint": 92
+    },
+    "4": {
+      "disjoint_strip_and_endpoints": 226,
+      "repeated_outside_endpoint": 88,
+      "terminal_endpoint_in_strip": 87,
+      "terminal_endpoint_in_strip+repeated_outside_endpoint": 15
+    },
+    "5": {
+      "disjoint_strip_and_endpoints": 30,
+      "repeated_outside_endpoint": 12,
+      "terminal_endpoint_in_strip": 10,
+      "terminal_endpoint_in_strip+repeated_outside_endpoint": 2
+    },
+    "6": {
+      "disjoint_strip_and_endpoints": 6,
+      "repeated_outside_endpoint": 2,
+      "terminal_endpoint_in_strip": 2
+    },
+    "7": {
+      "disjoint_strip_and_endpoints": 1
+    }
+  }
+}

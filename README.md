@@ -14,9 +14,15 @@ For the dodecahedral graph, the minimum refutation width over all matchings of e
 
 **Computational census.** The exhaustive matching checks establish that seven pairs are necessary for width 4 on the dodecahedron. The same method rules out halving the width from 8 to 4 on Desargues and Pappus with at most eight pairs. [Census method, certificates, and replay instructions](census/README.md)
 
+## One XOR pair on triangle-free graphs
+
+On a connected simple triangle-free cubic graph with odd total charge, one XOR pair yields width 4 exactly when the pair belongs to a transport cycle. The underlying graphs are precisely prisms and Möbius ladders. The proof settles open transport paths by growing a region with a boundary of at most three edges and reducing it to an unextended triangle-free cubic instance. [Full classification and overlap proof](experiments/battle-008/README.md)
+
 ## Experiments
 
 Battle 006 evaluates static and adaptive one-pair selection on held-out cubic graphs. It includes 779,175 exact trial labels, a direct resolution audit, Lean-checked witnesses, and proofs of structural rules for selecting XOR pairs. [Battle 006 results and replay](experiments/battle-006/README.md)
+
+Battle 007 checks every connected simple triangle-free cubic graph at order 18 and tests labeled one-switch variants of ladders through order 40. [Battle 007 corpus and replay](experiments/battle-007/README.md)
 
 ## Reproduce
 
