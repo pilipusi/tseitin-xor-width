@@ -24,6 +24,8 @@ Battle 006 evaluates static and adaptive one-pair selection on held-out cubic gr
 
 Battle 007 checks every connected simple triangle-free cubic graph at order 18 and tests labeled one-switch variants of ladders through order 40. [Battle 007 corpus and replay](experiments/battle-007/README.md)
 
+Umbreon also decides whether a Boolean formula has a satisfying assignment. On two 17,884-clause circuit formulas it correctly answered SAT and UNSAT, keeping at most 28 rows of partial assignments at a time. The experiment explains when this memory saving works and includes independent checks of both verdicts. [Decision experiment and replay](experiments/umbreon-decision/README.md)
+
 ## Reproduce
 
 Check the Lean proof using Lean 4.19.0 and Python 3.9 or newer.
