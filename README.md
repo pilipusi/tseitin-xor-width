@@ -2,6 +2,14 @@
 
 This repository contains a Lean 4 proof and a reproducible computational census for Tseitin contradictions on cubic graphs. Each extension defines one fresh variable as the XOR of two original edge variables. The input pairs are disjoint, all original clauses remain, and both original and auxiliary literals count toward ordinary resolution width.
 
+## Try Umbreon
+
+Find a width-four ordinary resolution proof on a 4,096-vertex graph, then rewire two edges and verify why every pair fails. The demo uses only Python. [Battle 009 experiment, controls and certificates](experiments/battle-009/README.md)
+
+```sh
+python3 experiments/battle-009/run.py demo --order 4096
+```
+
 ## Dodecahedral result
 
 For the dodecahedral graph, the minimum refutation width over all matchings of exactly $k$ XOR pairs is
